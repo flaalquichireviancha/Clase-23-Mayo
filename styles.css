@@ -1,0 +1,29 @@
+body {
+    font-famili: arial, sans-serif;
+    backgroud-color: lightblue;
+    display: flex;
+    justifi-content: center;
+    align-items: center;
+    height: 100vh
+    margin: 0;
+}
+    .cartd{
+        background- color: white;
+        width: 350px;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow:0 8px rgba(0,0,0);
+    }
+h1{
+    margin-bottom: 10px
+}
+p{
+    font-size: 1.rem;
+    color: #34495e;
+    margin-bottom: 20px
+}
+img{
+    width: 150px;
+    border-radius:50%;
+    box-shadow:
+}
